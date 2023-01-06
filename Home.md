@@ -1,0 +1,1 @@
+Bienvenido al repositorio de demostración openbootcamp-git, centrado en el aprendizaje de GitHub.
